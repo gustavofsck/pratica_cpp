@@ -1,9 +1,9 @@
 /*
- * Here a small function i made to search for within strings
+ * Heres a small function i made to search for strings within strings
  * i do not recommend actually using this anywhere as it is very innefficent.
  * and it was made just for exercising and fun
  *
- * i made small example on how one could use this
+ * i also made small example on how one could use this
  *
  * the code was commented to explain on more detail how everything is working
  */
@@ -82,6 +82,7 @@ inline std::pair<long int , long int> find_indices(const unsigned int positon_to
     return std::make_pair(-1 , -1);
 }
 
+/* EXAMPLE ON HOW ONE COULD USE THIS */
 int main()
 {
 	// we create a string called sample_text, it is the string in which we want to search for any recurring words
