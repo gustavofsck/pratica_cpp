@@ -1,4 +1,4 @@
 # pratica_cpp
 
-# # Um repositorio para guardar diversos projetos em c++
+## Um repositorio para guardar diversos projetos em c++
 
