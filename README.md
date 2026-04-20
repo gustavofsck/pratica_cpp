@@ -2,4 +2,4 @@
 
 # Um repositório para guardar diversos projetos em C++
 
-**Aviso: Por mais que este repositório esteja em português do Brasil, a maioria dos projetos está em inglês**
+**Aviso: Por mais que este repositório esteja em português do Brasil, a maioria dos projetos estão em inglês**
