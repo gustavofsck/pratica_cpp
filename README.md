@@ -1,4 +1,5 @@
 # pratica_cpp
 
-## Um repositorio para guardar diversos projetos em c++
+# Um repositório para guardar diversos projetos em C++
 
+**Aviso: Por mais que este repositório esteja em português do Brasil, a maioria dos projetos está em inglês**
